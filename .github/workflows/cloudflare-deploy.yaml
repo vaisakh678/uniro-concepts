@@ -53,5 +53,5 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: service-provider
-          directory: apps/web/dist
+          projectName: uniro-concepts
+          directory: out
